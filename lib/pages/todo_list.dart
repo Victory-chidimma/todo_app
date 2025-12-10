@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'package:todo_app/models/save_task.dart';
-import 'package:todo_app/models/task_model.dart';
 
 
 class TodoList extends StatelessWidget{
